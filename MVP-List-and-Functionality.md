@@ -14,6 +14,10 @@
 
 The primary functionality we want to achieve with this project is the ability for users to have a smooth experience renting an item from someone through a quick 5 minute application. You shouldn't need to buy and Xbox to play with one!
 
+Users will be able to create a listing of an item they'd like to rent out to other users; users can then look at listings and decide to rent the item or not based on some details of the item or how far it is. 
+
+Users will also be able to search for items by keyword or tags to narrow down their desired item to rent.
+
 Bonus: 
 
 1. **Ratings**
