@@ -21,7 +21,7 @@ Other
 
 Features
 ***
-* User Authentication using Bcrypt hashing
+* User Authentication
 * Users are able to login, signup and logout
 
 https://drive.google.com/file/d/13yOn7rwRsYfXFG2GYoySh_D3lQkE4tx0/view?usp=sharing
