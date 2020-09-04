@@ -1,7 +1,7 @@
 ### Borrow Me
 Borrow Me is a peer to peer advertising site for individuals to rent out items they own for a designated amount of time.
 ***
-Live Site(need heroku to link)
+[Live Site](https://borrow-me-app.herokuapp.com/#/)
 
 
 
